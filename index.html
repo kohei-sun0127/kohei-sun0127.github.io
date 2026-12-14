@@ -1,447 +1,125 @@
 <!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>近藤晃平 書道作品集 ｜ KOHEI KONDO ART PROJECT — 京都</title>
-<meta name="description" content="京都の書家・近藤晃平の作品集。夢・喜氣・一期一会・空・自然・自由・犬。書とことばで日本の美しさを世界へ届けるアートプロジェクト。作品はオンラインストアで迎えられます。">
-<meta name="keywords" content="近藤晃平,書道,書家,京都,作品集,デジタルアート,一期一会,KOHEI KONDO,Japanese calligraphy,Kyoto">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sol Laetus KOHEI — Japan through my eyes.</title>
+<meta name="description" content="Original Japanese calligraphy, words and photographs from Kyoto by Kohei Kondo.">
 <link rel="canonical" href="https://jokkers-terrace.github.io/kohei-working-site/">
-<meta name="theme-color" content="#0b0c0d">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="KOHEI KONDO ART PROJECT">
-<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website"><meta property="og:title" content="Sol Laetus KOHEI — Japan through my eyes.">
 <meta property="og:url" content="https://jokkers-terrace.github.io/kohei-working-site/">
-<meta property="og:title" content="近藤晃平 書道作品集 ｜ Words from Kyoto.">
-<meta property="og:description" content="京都から、書とことばで日本の美しさを世界へ届ける。">
-<meta property="og:image" content="https://jokkers-terrace.github.io/kohei-working-site/assets/og.png">
-<meta property="og:image:alt" content="KOHEI KONDO — Words from Kyoto.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@kohei_sun0127">
-<meta name="twitter:creator" content="@kohei_sun0127">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
- {"@type":"Person","@id":"#kohei","name":"近藤晃平","alternateName":"KOHEI KONDO","jobTitle":"書家・表現者","homeLocation":{"@type":"Place","name":"京都"},
-  "url":"https://jokkers-terrace.github.io/kohei-working-site/",
-  "sameAs":["https://x.com/kohei_sun0127","https://www.instagram.com/kohei_sun0127/","https://note.com/kohei_sun0127","https://www.youtube.com/@konkon_kyoto","https://www.tiktok.com/@kohei_kyoto","https://konzjapan.base.shop/"]},
- {"@type":"CollectionPage","name":"近藤晃平 書道作品集","about":{"@id":"#kohei"},"inLanguage":"ja"}
-]}
-</script>
+<meta property="og:image" content="https://jokkers-terrace.github.io/kohei-working-site/assets/kyoto.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@kohei_sun0127">
 <style>
-:root{
-  --night:#0b0c0d; --night-soft:#111315; --paper:#f1eee8; --washi:#efe7d6; --mist:#bdbab1;
-  --faint:#777873; --line:rgba(241,238,232,.18); --line-soft:rgba(241,238,232,.09);
-  --vermilion:#d66e59; --gold:#c9aa71; --ink:#1b1815;
-  --serif:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;
-  --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
-  --mono:ui-monospace,"SF Mono",Menlo,monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:var(--paper);font-family:var(--sans);line-height:1.8;letter-spacing:.035em;overflow-x:hidden}
-a{color:inherit} img{display:block;max-width:100%;height:auto} figure{margin:0} button{font:inherit;color:inherit}
-::selection{background:var(--vermilion);color:var(--paper)}
-:focus-visible{outline:2px solid var(--vermilion);outline-offset:4px}
-.shell{width:min(1160px,calc(100% - 48px));margin:auto}
-.eyebrow{margin:0 0 18px;font:10px/1.4 var(--mono);letter-spacing:.2em;color:var(--vermilion)}
-.section-title{font:400 clamp(2rem,4vw,4.2rem)/1.25 var(--serif);letter-spacing:.04em;margin:0;max-width:13ch}
-.lede{margin:24px 0 0;color:var(--mist);font-size:15px;max-width:42em}
-
-
-/* Header */
-.site-head{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,12,13,.55);border-bottom:1px solid var(--line-soft);transition:background .3s}
-.site-head .shell{height:70px;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:12px;font:600 12px/1 var(--mono);letter-spacing:.22em;text-decoration:none}
-.seal{display:grid;place-items:center;width:28px;height:28px;background:var(--vermilion);color:var(--paper);font:600 15px/1 var(--serif);letter-spacing:0;border-radius:3px;transform:rotate(-3deg)}
-.store{font:10px/1 var(--mono);letter-spacing:.16em;text-decoration:none;color:var(--mist);transition:color .2s}
-.store:hover{color:var(--vermilion)}
-.head-right{display:flex;align-items:center;gap:26px}.nav{display:flex;gap:20px}
-.nav a{position:relative;font:10px/1 var(--mono);letter-spacing:.16em;text-decoration:none;color:var(--mist);padding:6px 0}
-.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--vermilion);transform:scaleX(0);transform-origin:left;transition:transform .35s}
-.nav a:hover,.nav a.on{color:var(--paper)}.nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
-
-/* Hero = KOHEI Desk の「部屋」：灯籠の路地・朱の一筆・掛軸・京都時計・金粉 */
-.hero{position:relative;min-height:calc(100svh - 70px);display:grid;align-items:center;overflow:hidden;isolation:isolate;padding:clamp(56px,8vw,100px) 0 140px}
-.wall{position:absolute;inset:0;z-index:-3}
-.wall img{width:100%;height:115%;object-fit:cover;object-position:40% 60%;filter:brightness(.42) saturate(1.05)}
-.wall::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 45%,rgba(11,12,13,.2) 0%,rgba(11,12,13,.92) 85%),linear-gradient(transparent 70%,var(--night))}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,90px);align-items:center}
-.hero h1{font:400 clamp(2.1rem,5.4vw,6rem)/1.15 var(--serif);letter-spacing:.03em;margin:0}
-.hero h1 span{display:block;overflow:hidden;white-space:nowrap}
-.hero h1 span i{display:block;font-style:normal}
-.hero h1 span:nth-child(2) i{color:var(--vermilion)}
-.hero-copy{margin:30px 0 0;max-width:27em;color:var(--mist);font-size:15px}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.button{display:inline-flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);font:11px/1 var(--mono);letter-spacing:.11em;text-decoration:none;transition:background .2s,border-color .2s;background:rgba(11,12,13,.35)}
-.button:hover{background:var(--paper);border-color:var(--paper);color:var(--night)}
-.button.alt{border-color:transparent;background:none;color:var(--mist);padding-left:0}.button.alt:hover{background:none;color:var(--vermilion)}
-
-/* 掛軸：作品が入れ替わる */
-.kakejiku{position:relative;display:flex;gap:22px;align-items:flex-start}
-.scroll{position:relative;width:clamp(230px,24vw,320px);aspect-ratio:330/450;background:var(--washi);padding:12px;box-shadow:0 30px 70px rgba(0,0,0,.7);animation:sway 9s ease-in-out infinite;transform-origin:50% -40px;cursor:pointer;border:0}
-.scroll::before,.scroll::after{content:"";position:absolute;left:-12px;right:-12px;height:10px;border-radius:5px;background:linear-gradient(#3a2a1a,#15100b);box-shadow:0 2px 6px rgba(0,0,0,.5)}
-.scroll::before{top:-10px}.scroll::after{bottom:-10px}
-.scroll .cord{position:absolute;left:50%;top:-46px;width:70px;height:36px;margin-left:-35px;border:1px solid rgba(201,170,113,.5);border-bottom:0;border-radius:50% 50% 0 0/100% 100% 0 0}
-@keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
-.frame{position:relative;width:100%;height:100%;overflow:hidden;background:#f6f5f0}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 2s ease}
-.slide.on{opacity:1}
-.slide img{width:100%;height:100%;object-fit:cover}
-.slide.on img{animation:ken 9s ease-out both}
-@keyframes ken{from{transform:scale(1)}to{transform:scale(1.08)}}
-.scroll-title{writing-mode:vertical-rl;font:400 24px/1 var(--serif);letter-spacing:.35em;min-height:12em;transition:opacity .8s}
-.scroll-title small{font:10px/1 var(--mono);letter-spacing:.4em;color:var(--gold);margin-top:16px}
-
-/* 京都時計（わびさび） */
-.kyoto-clock{position:absolute;left:0;bottom:26px;display:flex;align-items:center;gap:14px;font:10px/1.5 var(--mono);letter-spacing:.2em;color:var(--mist)}
-.kyoto-clock svg{width:64px;height:64px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.6))}
-.kyoto-clock .face{fill:#cfc6b1}.kyoto-clock .ring{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-dasharray:180;stroke-dashoffset:22;filter:url(#rough)}
-.kyoto-clock .hand{stroke:var(--ink);stroke-linecap:round;transform-origin:32px 32px;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
-.kyoto-clock .sec{stroke:var(--vermilion)}
-.kyoto-clock b{display:block;font:400 18px/1.2 var(--serif);letter-spacing:.12em;color:var(--paper)}
-.scroll-note{position:absolute;right:0;bottom:30px;font:9px/1 var(--mono);letter-spacing:.18em;color:var(--faint);writing-mode:vertical-rl}
-.scroll-note::after{content:"";display:block;width:1px;height:46px;margin:12px auto 0;background:linear-gradient(var(--vermilion),transparent)}
-
-
-/* Work */
-.works{padding:130px 0}
-.works-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:44px}.works-heading .lede{margin:0;max-width:28em}
-.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
-.work{position:relative;background:var(--night);min-height:400px;overflow:hidden;text-align:left;display:flex;flex-direction:column;justify-content:end;padding:21px;isolation:isolate;border:0;cursor:zoom-in}
-.work.wide{grid-column:span 2}
-.work img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7;filter:saturate(.78) contrast(1.05);transition:transform .9s cubic-bezier(.2,.7,.1,1),opacity .35s,filter .35s}
-.work::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.86));z-index:-1}
-.work::before{content:"";position:absolute;left:21px;right:21px;bottom:16px;height:1px;background:var(--vermilion);transform:scaleX(0);transform-origin:left;transition:transform .5s;z-index:2}
-.work:hover img,.work:focus-visible img{transform:scale(1.06);opacity:.92;filter:saturate(1) contrast(1.05)}
-.work:hover::before{transform:scaleX(1)}
-.work>*{position:relative;z-index:1}.work-no{font:10px/1 var(--mono);letter-spacing:.12em;color:var(--gold);margin-bottom:auto}.work-type{font:9px/1 var(--mono);letter-spacing:.13em;color:var(--mist);margin:0 0 8px}.work h3{margin:0;font:400 1.65rem/1.25 var(--serif);letter-spacing:.06em}.work small{margin-top:12px;font:9px/1.3 var(--mono);letter-spacing:.13em;color:var(--mist)}
-
-/* 作品ビュー（ライトボックス）＋シェア */
-.viewer{position:fixed;inset:0;z-index:60;display:none;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);background:rgba(8,8,9,.96);backdrop-filter:blur(8px)}
-.viewer.open{display:grid}
-.viewer figure{display:grid;place-items:center;padding:clamp(20px,5vw,60px);min-height:0}
-.viewer figure img{max-height:calc(100svh - 120px);width:auto;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6);background:#f6f5f0;animation:rise .6s ease both}
-.viewer aside{padding:clamp(28px,5vw,64px) clamp(24px,4vw,56px);border-left:1px solid var(--line-soft);display:flex;flex-direction:column;justify-content:center;gap:18px;overflow:auto}
-.viewer h2{margin:0;font:400 clamp(2.4rem,4vw,3.6rem)/1.2 var(--serif);letter-spacing:.08em}
-.viewer .read{font:11px/1 var(--mono);letter-spacing:.24em;color:var(--gold)}
-.viewer p{margin:0;color:var(--mist);font-size:14px}
-.share{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.share a,.share button{padding:10px 13px;border:1px solid var(--line);background:none;font:10px/1 var(--mono);letter-spacing:.12em;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
-.share a:hover,.share button:hover{background:var(--paper);color:var(--night)}
-.viewer .close,.viewer .nav-btn{position:absolute;background:none;border:1px solid var(--line);width:44px;height:44px;cursor:pointer;font-size:18px}
-.viewer .close{top:18px;right:18px}.viewer .prev{left:18px;top:50%}.viewer .next{left:70px;top:50%}
-.viewer .close:hover,.viewer .nav-btn:hover{border-color:var(--vermilion);color:var(--vermilion)}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-@keyframes fadein{to{opacity:1}}
-
-/* About / Vision */
-.project{padding:120px 0;border-top:1px solid var(--line-soft)}
-.project-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(40px,10vw,150px);align-items:start}.project-mark{font:10px/1.5 var(--mono);letter-spacing:.17em;color:var(--vermilion);margin:0}.project-copy h2{margin:0;font:400 clamp(2rem,4vw,4rem)/1.32 var(--serif);letter-spacing:.05em;max-width:14ch}.project-copy p{max-width:45em;color:var(--mist);font-size:15px;margin:26px 0 0}.project-meta{display:flex;gap:17px;flex-wrap:wrap;margin-top:30px;font:9px/1.4 var(--mono);letter-spacing:.14em;color:var(--faint)}.project-meta span{border-top:1px solid var(--line);padding-top:9px}
-
-/* Statement */
-.statement{padding:145px 0;position:relative;overflow:hidden;background:linear-gradient(112deg,#12171a,#0b0c0d 66%)}
-.statement-grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(42px,10vw,150px);align-items:center}.statement-art{position:relative}.statement-art img{width:min(100%,390px);aspect-ratio:3/4;object-fit:cover;filter:grayscale(.15) contrast(1.08)}
-.statement-art::after{content:"喜氣 / KIKI";position:absolute;left:-11px;bottom:-26px;color:var(--vermilion);font:10px/1 var(--mono);letter-spacing:.19em;writing-mode:vertical-rl}.statement blockquote{font:400 clamp(2.2rem,4.6vw,4.8rem)/1.28 var(--serif);letter-spacing:.06em;margin:0}.statement blockquote em{font-style:normal;color:var(--vermilion)}.statement .lede{margin-top:29px}
-
-/* Philosophy */
-.axes{padding:120px 0;border-top:1px solid var(--line-soft)}.axis-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);margin-top:44px}.axis{background:var(--night);padding:28px 22px;transition:background .4s}.axis:hover{background:#15181a}.axis .work-no{display:block}.axis h3{font:400 1.35rem/1.5 var(--serif);letter-spacing:.05em;margin:14px 0 0}.axis p{color:var(--mist);font-size:13px;margin:14px 0 0}
-
-/* Music */
-.music{padding:120px 0;border-top:1px solid var(--line-soft);background:#0e1012}.project-copy .music-en{margin-top:10px;font:11px/1.6 var(--mono);letter-spacing:.1em;color:var(--faint)}.music-link{margin-top:30px}
-
-/* Notes / X */
-.journal{padding:135px 0}.journal-top{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:46px}.journal-top .lede{margin:0}.x-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:38px;align-items:start}.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.posts .twitter-tweet{margin:0!important;min-width:0!important}.x-aside{padding:22px;border-left:1px solid var(--line);color:var(--mist)}.x-aside p{font:13px/1.9 var(--sans);margin:0 0 20px}.text-link{font:10px/1.4 var(--mono);letter-spacing:.13em;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--vermilion);padding-bottom:5px}.text-link:hover{color:var(--vermilion)}.fallback{color:var(--mist);font-size:13px;margin:0}.fallback a{color:var(--paper)}
-
-/* Collecting */
-.collect{padding:120px 0;background:#101214;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}.collect-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,9vw,130px);align-items:center}.collect-card{padding:28px;border:1px solid var(--line);background:linear-gradient(140deg,rgba(214,110,89,.13),transparent 58%)}.collect-card h2{font:400 clamp(2rem,3.8vw,3.8rem)/1.3 var(--serif);letter-spacing:.05em;margin:0}.collect-card p{color:var(--mist);font-size:14px;margin:20px 0 29px;max-width:34em}.collect-link{display:inline-flex;align-items:center;gap:12px;padding:14px 16px;background:var(--paper);color:var(--night);font:10px/1 var(--mono);letter-spacing:.14em;text-decoration:none;transition:background .2s}.collect-link:hover{background:var(--vermilion);color:var(--paper)}.collect-note{padding:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.collect-note h3{margin:0;font:400 1.45rem/1.45 var(--serif);letter-spacing:.05em}.collect-note p{font-size:13px;color:var(--mist);margin:11px 0 0;max-width:31em}.collect-note .eyebrow{margin-bottom:12px}
-
-/* Connect */
-.connect{padding:130px 0 48px}.connect-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}.socials{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:42px}.socials a{padding:15px 11px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:10px/1.2 var(--mono);letter-spacing:.13em;text-decoration:none;transition:background .2s,color .2s}.socials a:hover{background:var(--paper);color:var(--night)}.contact-art{justify-self:end;width:min(100%,330px);opacity:.78}.contact-art img{aspect-ratio:4/3;object-fit:cover;filter:grayscale(.25)}
-footer{display:flex;justify-content:space-between;gap:20px;padding:26px 0;border-top:1px solid var(--line);font:9px/1.5 var(--mono);letter-spacing:.14em;color:var(--faint)}
-
-/* スクロールで現れる */
-.reveal{opacity:0;transition:opacity 1.2s ease}
-.reveal.in{opacity:1;transform:none}
-
-@media(max-width:980px){.hero-grid{grid-template-columns:1fr}.kakejiku{margin-top:28px;padding-left:12px}.scroll{width:min(62vw,240px)}.scroll-title{font-size:20px}}
-@media(max-width:850px){.project-grid,.statement-grid,.journal-top,.collect-grid,.connect-grid{grid-template-columns:1fr}.works-heading{display:block}.works-heading .lede{margin-top:18px}.work-grid{grid-template-columns:repeat(2,1fr)}.work.wide{grid-column:span 2}.work{min-height:340px}.project{padding:90px 0}.statement{padding:110px 0}.statement-art{order:2}.statement-art img{width:min(100%,320px)}.journal-top{gap:24px}.x-layout{grid-template-columns:1fr}.x-aside{border-left:0;border-top:1px solid var(--line);padding:24px 0}.contact-art{justify-self:start}.connect-grid{gap:24px}.axis-grid{grid-template-columns:repeat(2,1fr)}.site-head .shell{height:auto;flex-wrap:wrap;gap:10px;padding:14px 0}.head-right{width:100%;flex-wrap:wrap;gap:10px}.head-right .store{order:1}.head-right .nav{order:2;width:100%}.nav{gap:16px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}.viewer{grid-template-columns:1fr;overflow:auto}.viewer figure img{max-height:60svh}.viewer aside{border-left:0;border-top:1px solid var(--line-soft)}.viewer .prev,.viewer .next{top:18px}.scroll-note{display:none}}
-@media(max-width:520px){.shell{width:min(100% - 32px,1160px)}.store{font-size:9px;white-space:nowrap;padding:8px 0}.hero{min-height:auto;padding:56px 0 120px}.hero h1{font-size:clamp(2.3rem,10.5vw,4.7rem);max-width:none;font-size:clamp(1.9rem,9vw,4rem)}.hero-copy{font-size:14px}.work-grid,.posts{grid-template-columns:1fr}.work.wide{grid-column:auto}.work{min-height:360px}.works,.journal{padding:90px 0}.socials{grid-template-columns:repeat(2,1fr)}.axis-grid{grid-template-columns:1fr}.axes,.music{padding:90px 0}footer{display:block}footer span+span{display:block;margin-top:8px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1}}
-</style>
-</head>
-<body>
-  <!-- かすれ用のフィルタ（墨の線） -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg>
-
-
-  <header class="site-head">
-    <div class="shell">
-      <a class="brand" href="#top" aria-label="KOHEI KONDO トップへ"><span class="seal" aria-hidden="true">晃</span>KOHEI KONDO / ART PROJECT</a>
-      <div class="head-right">
-        <nav class="nav" aria-label="サイト内"><a href="#about">ABOUT</a><a href="#works">WORKS</a><a href="#philosophy">WORDS</a><a href="#music">MUSIC</a><a href="#journal">JOURNAL</a><a href="#connect">CONTACT</a></nav>
-        <a class="store" href="#collect">COLLECT WORKS ↗</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wall" aria-hidden="true"><img src="assets/kyoto-alley.jpg" alt="" width="1350" height="1800"></div>
-      <div class="shell hero-grid">
-        <div>
-          <p class="eyebrow">THE KOHEI KONDO PROJECT / KYOTO, JAPAN</p>
-          <h1 id="hero-title"><span><i>日本の美しさを、</i></span><span><i>世界の言葉へ。</i></span></h1>
-          <p class="hero-copy">京都の静けさ、余白、祈り。<br>書家・近藤晃平の作品を通して、日本の感覚を現代の暮らしへ届けるアートプロジェクトです。</p>
-          <div class="actions">
-            <a class="button" href="#works">作品を見る <span aria-hidden="true">↓</span></a>
-            <a class="button alt" href="#collect">作品を迎える <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <div class="kakejiku">
-          <button class="scroll" type="button" id="scroll" aria-label="掛軸の作品を大きく見る"><span class="cord" aria-hidden="true"></span><div class="frame" id="frame"></div></button>
-          <p class="scroll-title" id="scroll-title" aria-live="polite"></p>
-        </div>
-      </div>
-      <div class="shell" style="position:absolute;left:0;right:0;bottom:0;height:0">
-        <div class="kyoto-clock" aria-label="京都の現在時刻">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><circle class="face" cx="32" cy="32" r="30"/><circle class="ring" cx="32" cy="32" r="25" transform="rotate(-80 32 32)"/><line class="hand hr" x1="32" y1="32" x2="32" y2="18" stroke-width="3.2"/><line class="hand mn" x1="32" y1="32" x2="32" y2="11" stroke-width="2"/><line class="hand sec" x1="32" y1="36" x2="32" y2="10" stroke-width="1"/><circle cx="32" cy="32" r="2" fill="#1b1815"/></svg>
-          <span>NOW IN KYOTO<b id="kyoto-time">--:--</b><span id="kyoto-season"></span></span>
-        </div>
-        <p class="scroll-note">SCROLL</p>
-      </div>
-    </section>
-
-    <section class="project" id="about" aria-labelledby="project-title">
-      <div class="shell project-grid">
-        <p class="project-mark reveal">ABOUT THE PROJECT<br>／ 近藤晃平について</p>
-        <div class="project-copy reveal"><h2 id="project-title">一本の線に、<br>日本の時間を宿す。</h2><p>近藤晃平は、書を起点に、ことば・音・映像・デジタルアートを横断する京都の表現者です。古くから受け継がれてきた筆と墨の美意識を、世界の誰かの日常に置ける形へ。KOHEI KONDO ART PROJECT は、その作品と思想を届けるための公式プラットフォームです。</p><div class="project-meta"><span>CONTEMPORARY CALLIGRAPHY</span><span>WORDS / MUSIC / DIGITAL ART</span><span>FROM KYOTO TO THE WORLD</span></div></div>
-      </div>
-    </section>
-
-    <section class="works" id="works" aria-labelledby="works-title">
-      <div class="shell">
-        <div class="works-heading">
-          <div class="reveal"><p class="eyebrow">SELECTED WORKS / 作品集</p><h2 class="section-title" id="works-title">Words<br>from Kyoto.</h2></div>
-          <p class="lede reveal">筆の勢い、墨の濃淡、そして余白。京都で生まれた一瞬の線を、日常に置ける形へ。作品をクリックすると大きく見られます。気に入った一枚は、そのままシェアしてください。</p>
-        </div>
-        <div class="work-grid" id="work-grid"></div>
-      </div>
-    </section>
-
-    <section class="statement" aria-labelledby="story-title">
-      <div class="shell statement-grid">
-        <figure class="statement-art reveal"><img src="assets/kiki-preview.jpg" alt="近藤晃平の書道作品「喜氣」" loading="lazy"></figure>
-        <div class="reveal">
-          <p class="eyebrow">ARTWORK STORY / 喜氣</p>
-          <blockquote id="story-title">喜びの氣が、<br>自分から周囲へ<br><em>広がっていく。</em></blockquote>
-          <p class="lede">「喜氣（きき）」は、祝い、祝福、生きる歓びを結んだ言葉です。見る人の内側にある軽やかな力が、やがて周囲へ広がっていくことを願っています。</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="axes" id="philosophy" aria-labelledby="philosophy-title">
-      <div class="shell">
-        <div class="works-heading">
-          <div class="reveal"><p class="eyebrow">PHILOSOPHY / ことばの根っこ</p><h2 class="section-title" id="philosophy-title">書く前に、<br>問いがある。</h2></div>
-          <p class="lede reveal">作品も文章も、同じ四つの問いから生まれています。noteでは、この問いを「事実 → 現場 → 人生」の順に掘り下げています。</p>
-        </div>
-        <div class="axis-grid">
-          <article class="axis reveal"><span class="work-no">01</span><h3>「なんで？」<br>という問い</h3><p>当たり前とされているものに、もう一度「なんで？」を向ける。そこから、ことばが始まります。</p></article>
-          <article class="axis reveal"><span class="work-no">02</span><h3>古びることと、<br>朽ちることは違う</h3><p>手を入れ続けるものは、古くなっても美しい。京都の町と、そこで暮らす人から教わった美学です。</p></article>
-          <article class="axis reveal"><span class="work-no">03</span><h3>生と死を、<br>近くで見てきた</h3><p>身近な人との別れや、人生の先輩たちとの対話。限りがあるからこそ、一期一会を大切にしています。</p></article>
-          <article class="axis reveal"><span class="work-no">04</span><h3>日本の光と、<br>その現実</h3><p>美しさの裏には、そこで生きる人の現実がある。光と影の両方を見つめて、日本を語りたい。</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="music" id="music" aria-labelledby="music-title">
-      <div class="shell project-grid">
-        <p class="project-mark reveal">MUSIC<br>／ 音</p>
-        <div class="project-copy reveal"><h2 id="music-title">京都から、<br>音を選ぶ。</h2><p>DJとして選んだ曲を、Apple Musicのプレイリストにまとめています。</p><p lang="en" class="music-en">Explore my DJ selections on Apple Music.</p><!-- プレイリストを差し替えるときは href だけ変える --><a class="collect-link music-link" href="https://music.apple.com/jp/playlist/j/pl.u-oZyl3XWTDvmvby" target="_blank" rel="noopener">Apple Musicで聴く ↗</a></div>
-      </div>
-    </section>
-
-    <section class="project" id="vision" aria-labelledby="vision-title">
-      <div class="shell project-grid">
-        <p class="project-mark reveal">VISION<br>／ これから</p>
-        <div class="project-copy reveal"><h2 id="vision-title">日本の魅力を、<br>世界へ。</h2><p>京都から始めて、書・ことば・映像を通して、日本の美しさとその奥にある人の営みを世界へ届けていきます。表現を続けるための土台づくりも、すべてこの目的のためにあります。</p><div class="project-meta"><span>KYOTO</span><span>JAPAN</span><span>TO THE WORLD</span></div></div>
-      </div>
-    </section>
-
-    <section class="collect" id="collect" aria-labelledby="collect-title">
-      <div class="shell collect-grid">
-        <div class="collect-card reveal"><p class="eyebrow">COLLECT THE WORKS</p><h2 id="collect-title">気に入った言葉を、<br>あなたの場所へ。</h2><p>デジタルアート、プリント、壁紙として作品を迎えられます。作品との出会いから、日々に置くまでをシンプルに。</p><a class="collect-link" href="https://konzjapan.base.shop/items/all" target="_blank" rel="noopener">ONLINE STORE を見る ↗</a></div>
-        <div class="collect-note reveal"><p class="eyebrow">NEXT CHAPTER / NFT</p><h3>作品の来歴と価値を、<br>次のかたちへ。</h3><p>NFTコレクションは準備中です。デジタル上でも作品の背景と所有の物語を大切にできる、新しい発表の場を構想しています。</p></div>
-      </div>
-    </section>
-
-    <section class="journal shell" id="journal" aria-labelledby="journal-title">
-      <div class="journal-top">
-        <div class="reveal"><p class="eyebrow">JOURNAL / X</p><h2 class="section-title" id="journal-title">制作の背景と、<br>京都の日々。</h2></div>
-        <p class="lede reveal">作品に込めた言葉や、制作の途中に出会った景色。新しい発信は、こちらから。</p>
-      </div>
-      <div class="x-layout">
-        <div class="posts" id="x-posts" aria-live="polite"></div>
-        <aside class="x-aside"><p>近藤晃平のいちばん新しい言葉と、作品の背景へ。Xでは、京都からの小さな発見も記録しています。</p><a class="text-link" href="https://x.com/kohei_sun0127" target="_blank" rel="noopener">@kohei_sun0127 を開く ↗</a></aside>
-      </div>
-      <p class="fallback" id="x-fallback" hidden>Xの投稿を読み込めませんでした。<a href="https://x.com/kohei_sun0127" target="_blank" rel="noopener">@kohei_sun0127</a> をご覧ください。</p>
-    </section>
-
-    <section class="connect shell" id="connect" aria-labelledby="connect-title">
-      <div class="connect-grid"><div class="reveal"><p class="eyebrow">FOLLOW THE PROJECT</p><h2 class="section-title" id="connect-title">次の作品との<br>出会いを、ここから。</h2><p class="lede">新作、展示、制作の背景。KOHEI KONDO ART PROJECT の最新情報は、各SNSからお届けします。</p><div class="socials"><a href="https://www.instagram.com/kohei_sun0127/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="https://x.com/kohei_sun0127" target="_blank" rel="noopener">X ↗</a><a href="https://www.youtube.com/@konkon_kyoto" target="_blank" rel="noopener">YOUTUBE ↗</a><a href="https://note.com/kohei_sun0127" target="_blank" rel="noopener">NOTE ↗</a><a href="https://www.tiktok.com/@kohei_kyoto" target="_blank" rel="noopener">TIKTOK ↗</a><a href="https://konzjapan.base.shop/items/all" target="_blank" rel="noopener">ONLINE STORE ↗</a></div></div><figure class="contact-art reveal"><img src="assets/ichigo-ichie-preview.jpg" alt="近藤晃平の書道作品「一期一会」" loading="lazy"></figure></div>
-      <footer><span>近藤 晃平 ／ KOHEI KONDO</span><span>© 2026 KOHEI KONDO &nbsp; KYOTO, JAPAN</span></footer>
-    </section>
-  </main>
-
-  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="v-title">
-    <figure><img id="v-img" alt=""></figure>
-    <aside>
-      <span class="read" id="v-read"></span>
-      <h2 id="v-title"></h2>
-      <p id="v-text"></p>
-      <a class="collect-link" href="https://konzjapan.base.shop/items/all" target="_blank" rel="noopener">この作品を迎える（STORE） ↗</a>
-      <div class="share" aria-label="この作品をシェア">
-        <a id="sh-x" target="_blank" rel="noopener">X でシェア</a>
-        <a id="sh-line" target="_blank" rel="noopener">LINE で送る</a>
-        <a id="sh-fb" target="_blank" rel="noopener">FACEBOOK</a>
-        <button type="button" id="sh-copy">リンクをコピー</button>
-      </div>
-    </aside>
-    <button class="close" type="button" aria-label="閉じる">×</button>
-    <button class="nav-btn prev" type="button" aria-label="前の作品">←</button>
-    <button class="nav-btn next" type="button" aria-label="次の作品">→</button>
-  </div>
-
+*{box-sizing:border-box}html{--ink:#25251f;--paper:#faf9f5;--red:#a13824;--line:#d6d3ca;--gap:clamp(22px,6vw,112px);background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,'Hiragino Mincho ProN','Yu Mincho',serif;scroll-padding-top:16px}
+body,h1,h2,h3,p,figure{margin:0}body{max-width:1880px;margin:auto}button,a,select{color:inherit;cursor:pointer;background:none;border:0;text-decoration:none;font:inherit;padding:0}button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:4px}a:hover,button:hover{color:var(--red)}img{width:100%;display:block;object-fit:cover}header,.row,nav,.tools,.brand,.arrows,.links{display:flex;align-items:center;justify-content:space-between;gap:20px}header,footer,section{padding-inline:var(--gap)}header{height:88px;border-bottom:1px solid var(--line);position:relative;z-index:3}
+.brand{font-size:clamp(19px,1.65vw,32px);letter-spacing:-.04em;gap:11px;white-space:nowrap}.brand i{display:block;width:1.12em;height:1.12em;background:#b83d24;border-radius:50%}
+nav,.small,.action,.line,.tools,.links,.tag,.arrows,select{font:12px/1.5 Arial,'Hiragino Sans',sans-serif;letter-spacing:.09em}nav{gap:clamp(15px,2.3vw,48px);font-size:13px;letter-spacing:.035em}nav a{padding-block:12px}.tools{gap:10px}.tools button{padding-block:11px}.tools [aria-pressed=true]{border-bottom:1px solid}.tools span{color:#bbb}#menu{display:none}
+.hero,.split{display:grid;grid-template-columns:43fr 57fr;align-items:center;gap:4vw}.hero{padding-block:clamp(32px,4vw,80px);border-bottom:1px solid var(--line)}
+.small,.tag{text-transform:uppercase;font-size:11px;letter-spacing:.17em}.tag{color:var(--red);display:flex;align-items:center;gap:13px}.tag:before{content:'';width:32px;height:1px;background:currentColor}
+h1,h2,h3{font-weight:400;line-height:1.05;letter-spacing:-.045em}h1{font-size:clamp(48px,6.35vw,118px);margin:32px 0 22px}h1 em{font-size:.82em;white-space:nowrap;letter-spacing:-.055em}h1:lang(ja){font-size:clamp(34px,3.5vw,72px);line-height:1.5;letter-spacing:.025em}.sub{letter-spacing:.12em;font-size:clamp(13px,1.1vw,20px)}.actions{display:flex;gap:clamp(16px,2.2vw,46px);align-items:center;margin-top:42px;flex-wrap:wrap}
+.action,.line{display:inline-flex;gap:20px;align-items:center;font-size:13px;letter-spacing:.03em}.action{background:var(--ink);color:white;padding:14px 23px}.action:hover{background:var(--red);color:white}.line{border-bottom:1px solid;padding:7px 0}.hero figure{position:relative}.hero img{height:clamp(430px,38vw,700px);object-position:43% center}.hero figcaption{margin-top:14px}.arrows{gap:14px}.arrows button,.close{font:22px Georgia;width:40px;height:40px;border:1px solid #bcbab2;border-radius:50%}
+section:not(.hero){padding-block:clamp(56px,6vw,110px);border-bottom:1px solid var(--line)}h2{font-size:clamp(42px,4.6vw,90px);margin:15px 0 24px}h2:lang(ja){font-size:clamp(32px,3vw,64px);letter-spacing:.04em;line-height:1.4}h3{font-size:32px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:42px 3vw;margin:22px 0 35px}.grid button{text-align:left}.mount{background:#ece9e1;display:grid;place-items:center;aspect-ratio:1/1.13;padding:9%;overflow:hidden}.mount img{height:100%;min-height:0;object-fit:contain;filter:drop-shadow(1px 4px 4px #362d201c);transition:transform .45s}.grid button:hover img{transform:scale(1.035)}.name{font-size:24px;margin-top:16px}.name small{font-size:16px;font-style:italic;margin-left:8px}.muted,.prose{color:#59594f}.prose{max-width:49ch;line-height:1.85;margin:18px 0}.split{gap:7vw;grid-template-columns:1fr 1fr}.split>img,.split>div>img{max-height:560px;object-fit:contain}.wash{background:#efede6}select{padding:12px;border:1px solid #bcbab2;width:100%;font-size:16px;margin-bottom:24px}.letter{text-align:center;font-size:clamp(70px,9vw,180px);line-height:1.4}.example{border-left:1px solid var(--red);padding-left:18px;margin:24px 0}.example span{display:block;font-style:italic}.shopArt{background:#fff;padding:6%}.shopArt img{height: min(50vh,500px)}footer{padding-block:55px}.links{flex-wrap:wrap;justify-content:start;margin:26px 0}
+dialog{background:var(--paper);color:inherit;border:0;padding:55px 5vw;width:min(1080px,94vw);max-height:92dvh}dialog::backdrop{background:#141510af}dialog img{max-height:62vh!important}.close{position:absolute;right:12px;top:12px}.detail{gap:4vw}dialog .links{margin-bottom:0}body:has(dialog[open]){overflow:hidden}.large{font-size:1.25em}.sale{color:var(--red);margin:10px 0}.end{margin-top:35px}
+@media(max-width:1000px){#menu{display:block;font-size:22px;margin-left:10px}nav{display:none}nav.open{display:grid;position:absolute;inset:100% 0 auto;background:var(--paper);gap:0;padding:16px var(--gap);border-bottom:1px solid var(--line)}.hero{grid-template-columns:1fr 1fr}.actions{margin-top:26px}.action,.line{gap:10px}.action{padding:13px}.grid{grid-template-columns:1fr 1fr}.hero img{height:390px}}
+@media(max-width:740px){header{height:68px;gap:6px}.brand{font-size:19px;gap:7px}.tools{gap:6px}.tools button{letter-spacing:0}#menu{margin-left:4px}.hero,.split{grid-template-columns:100%;gap:32px}.hero{padding-top:42px;padding-bottom:24px}h1{font-size:clamp(45px,12.3vw,78px);margin:18px 0 13px}h1:lang(ja){font-size:8.5vw}.hero img{height:clamp(240px,70vw,395px)}.small,.tag{font-size:10px;letter-spacing:.12em}.arrows{gap:6px}.hero figcaption{margin-top:9px}.grid{gap:25px 14px}.grid button:first-child{grid-column:1/-1}.name{font-size:19px;margin-top:9px}.name small{font-size:14px;margin:0;display:block}.grid .small{font-size:9px}.split>img,.split>div>img{max-height:360px}.split .letter{font-size:66px}.row{gap:8px;flex-wrap:wrap}dialog{padding:55px 22px 30px}dialog img{max-height:36vh!important}.links{gap:15px}.actions{gap:17px}.sub{letter-spacing:.06em}.line,.action{font-size:12px}.grid .mount{padding:7%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+section>*,.grid>*,.split>*,.hero>*,.mount>*{min-width:0}select{max-width:100%}.mount{grid-template:100% / 100%}.mount img{max-height:100%}footer h2{font-size:clamp(23px,5.8vw,74px)}.detail h2{font-size:clamp(31px,3.5vw,58px);overflow-wrap:anywhere}.sale{font-size:15px}.detail .links{gap:12px}.detail .line{max-width:100%;overflow-wrap:anywhere}.tag{flex-wrap:wrap}#clock{letter-spacing:.08em}header .brand{letter-spacing:-.055em}
+@media(max-width:360px){.brand{font-size:16px}.tools{font-size:11px}.hero h1{font-size:11vw}.hero h1:lang(ja){font-size:8vw}.hero .actions{gap:12px}.action,.line{font-size:11px}.arrows button{width:35px;height:35px}}
+#pause{border:0;font-size:15px;width:24px}.hero figcaption{flex-wrap:wrap}.hero .arrows{gap:7px}.mount{min-height:0}.grid button{width:100%} .detail .arrows{justify-content:flex-start}</style></head>
+<body id="top"><header><a href="#home" class="brand"><i></i>Sol Laetus KOHEI</a><nav id="nav"></nav><div class="tools"><button id="en" lang="en">EN</button><span>/</span><button id="ja" lang="ja">日本語</button><button id="menu" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main id="home"></main><footer id="connect"></footer><dialog id="modal"><button class="close" type="button" aria-label="Close">×</button><div id="inside"></div></dialog>
 <script>
-/* ─────────────────────────────────────────────
-   作品はこの配列に足すだけで、作品集・掛軸・流れる帯・シェアに反映されます。
-   画像は assets/ に置く（文字を焼き込まない）。id は URL（#work=yume）になります。
-   ───────────────────────────────────────────── */
-const WORKS = [
-  {id:"yume",   title:"夢",     read:"YUME / DREAM",   type:"DIGITAL ART",  img:"assets/dream-hero.jpg",          hero:"assets/dream-hero.jpg", text:"見えない未来へ、筆一本で踏み出すための一字。", wide:true},
-  {id:"kiki",   title:"喜氣",   read:"KIKI / JOY",     type:"CALLIGRAPHY",  img:"assets/kiki-preview.jpg",         text:"喜びの氣が、自分から周囲へ広がっていく。祝い・祝福・生きる歓びを結んだ言葉。"},
-  {id:"ichigo", title:"一期一会", read:"ICHIGO ICHIE",  type:"CALLIGRAPHY",  img:"assets/ichigo-ichie-preview.jpg", text:"この出会いは、二度と同じかたちでは訪れない。限りがあるから、いまを大切に。"},
-  {id:"sora",   title:"空",     read:"SORA / SKY",     type:"CALLIGRAPHY",  img:"assets/sora-preview.jpg",         text:"何もないのではなく、すべてを受け入れる余白としての「空」。"},
-  {id:"shizen", title:"自然",   read:"SHIZEN / NATURE", type:"CALLIGRAPHY", img:"assets/shizen.jpg",               text:"京都の四季と、ありのままの線。手を加えすぎない美しさ。"},
-  {id:"jiyu",   title:"自由",   read:"JIYU / FREEDOM", type:"CALLIGRAPHY",  img:"assets/jiyu.jpg",                 text:"場所にも、時間にも縛られずに生きるという意思を一字に。"},
-  {id:"inu",    title:"犬",     read:"INU / DOG",      type:"CALLIGRAPHY",  img:"assets/inu.jpg",                  text:"まっすぐで、忠実で、どこか可笑しい。暮らしのそばにいる存在を、一筆で。"}
-];
-const SITE = "https://jokkers-terrace.github.io/kohei-working-site/";
-
-/* Xの投稿は、この配列にURLを足すだけで増やせます。 */
-const POSTS = [
-  "https://x.com/kohei_sun0127/status/1947951742907449491",
-  "https://x.com/kohei_sun0127/status/1837700492887290123"
-];
-
-const $ = s => document.querySelector(s);
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* 作品集 */
-(function(){
-  const grid = $('#work-grid');
-  WORKS.forEach((w,i) => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'work reveal' + (w.wide ? ' wide' : '');
-    b.setAttribute('aria-label', `作品「${w.title}」を大きく見る`);
-    b.innerHTML = `<img src="${w.img}" alt="近藤晃平の書道作品「${w.title}」" loading="lazy"><span class="work-no">${String(i+1).padStart(2,'0')}</span><p class="work-type">${w.type}</p><h3>${w.title}</h3><small>${w.read} ・ VIEW ＋ SHARE</small>`;
-    b.onclick = () => openWork(i);
-    grid.appendChild(b);
-  });
-})();
-
-/* 作品ビュー＋シェア（URL に #work=xx が付くので、そのままリンクで共有できる） */
-const viewer = $('#viewer'); let cur = 0, lastFocus = null;
-function openWork(i, push = true){
-  cur = (i + WORKS.length) % WORKS.length; const w = WORKS[cur];
-  const img = $('#v-img'); img.src = w.hero || w.img; img.alt = `近藤晃平の書道作品「${w.title}」`;
-  img.style.animation = 'none'; img.offsetHeight; img.style.animation = '';
-  $('#v-title').textContent = w.title; $('#v-read').textContent = w.read; $('#v-text').textContent = w.text;
-  const url = `${SITE}#work=${w.id}`;
-  const msg = `近藤晃平の書「${w.title}」｜京都から、書とことばで日本の美しさを。`;
-  $('#sh-x').href = `https://x.com/intent/post?text=${encodeURIComponent(msg)}&url=${encodeURIComponent(url)}&via=kohei_sun0127`;
-  $('#sh-line').href = `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}`;
-  $('#sh-fb').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;
-  $('#sh-copy').textContent = 'リンクをコピー'; $('#sh-copy').dataset.url = url;
-  if (!viewer.classList.contains('open')) { lastFocus = document.activeElement; viewer.classList.add('open'); document.body.style.overflow = 'hidden'; viewer.querySelector('.close').focus(); }
-  if (push) history.replaceState(null, '', `#work=${w.id}`);
-  document.title = `「${w.title}」近藤晃平 書道作品集`;
+const $=s=>document.querySelector(s),BASE='https://konzjapan.base.shop/items/all',IG='https://www.instagram.com/kohei_sun0127/';
+const WORKS=[
+// id | kanji | kana | romaji | meaning | image | example | translation | context EN/JA | artist EN/JA
+['taiyo','太陽','たいよう','Taiyō','The sun','taiyo','太陽が昇る。','The sun rises.','Taiyō names the sun itself. In ordinary conversation, ohisama is a warmer, more familiar way to speak of it.','「太陽」は天体の名前。日常では、親しみを込めて「お日さま」とも呼びます。'],
+['en','縁','えん','En','Connection','en','ご縁がありました。','Our paths crossed.','Go-en is the bond that brings people together. Adding go gives the word a polite warmth.','人と人を結ぶ巡り合わせを「縁」といいます。「ご縁」と言うと、相手との出会いを大切にする響きが加わります。'],
+['ichigo','一期一会','いちごいちえ','Ichigo ichie','A once-in-a-lifetime encounter','ichigo','今日の出会いも一期一会。','Even this meeting will happen only once.','In the tea tradition, a gathering deserves our full attention, even if the same guests return.','茶の湯で大切にされる心構え。同じ顔ぶれで集まっても、その日の一席は一度きりです。','We will never meet in quite this way again. That is why this moment matters.','この出会いは、二度と同じかたちでは訪れない。限りがあるから、いまを大切に。'],
+['sora','空','そら','Sora','Sky','sora-preview','空を見上げる。','I look up at the sky.','Read sora, this is the sky above you. Read kara, as in an empty box, the same character describes what is missing.','見上げる「空」はそら。「空の箱」では、から。読み方一つで、景色から中身の話に変わります。','I see room in the sky for everything.','何もないのではなく、すべてを受け入れる余白としての「空」。'],
+['tsuki','月','つき','Tsuki','Moon','tsuki','月が出た。','The moon is out.','Tsukimi means moon viewing. The same character marks a month in a date.','月を眺めて楽しむ「月見」。暦の「一月」では、同じ字を「がつ」と読みます。'],
+['jiyu','自由','じゆう','Jiyū','Freedom','jiyu','ご自由にどうぞ。','Please help yourself.','This invitation often appears beside something you may take without asking.','自由に取ってよいもののそばでよく見かける、相手に選択をゆだねる言葉です。','I want to live without being bound to a place or a schedule.','場所にも、時間にも縛られずに生きるという意思を一字に。'],
+['kiki','喜氣','きき','Kiki','Joy','kiki-preview','喜びを分かち合う。','We share our joy.','氣 is an older form of 気. Here it suggests a feeling of joy in the air.','「氣」は「気」の旧字体。喜びが満ちる様子を表す言葉です。','Joy spreads from one person to the next.','喜びの氣が、自分から周囲へ広がっていく。'],
+['inu','犬','いぬ','Inu','Dog','inu','犬と散歩する。','I take a walk with my dog.','In everyday speech you might hear wan-chan, an affectionate name that comes from the sound of a bark.','犬の鳴き声「ワン」から、親しみを込めて「ワンちゃん」とも呼びます。','Loyal, direct, and a little funny.','まっすぐで、忠実で、どこか可笑しい。'],
+['yume','夢','ゆめ','Yume','Dream','dream-preview','夢を見る。','I have a dream.','Yume can describe what you see in sleep or what you hope to do one day.','寝ている間に見るものも、いつか実現したいことも「夢」と呼びます。','A first brushstroke into a future I cannot see.','見えない未来へ、筆一本で踏み出すための一字。'],
+['shizen','自然','しぜん','Shizen','Nature','shizen','自然に笑みがこぼれた。','A smile came naturally.','Shizen describes the natural world. Add ni and it can mean effortlessly or spontaneously.','山や川を指す「自然」。「自然に」と言うと、無理に意識しない様子を表します。','The seasons in Kyoto and a line left as it is.','京都の四季と、ありのままの線。手を加えすぎない美しさ。'],
+['hara','腹','はら','Hara','Belly','','腹を決める。','I make up my mind.','Hara appears in expressions of resolve. Hara ga tatsu means getting angry. Hara ga suwaru describes staying steady under pressure.','「腹が立つ」は怒り、「腹が据わる」は動じないこと。「腹を決める」は覚悟を決めることです。'],
+['kokoro','心','こころ','Kokoro','Heart / mind','','心に残る。','It stays with me.','Kokoro brings feeling and thought together. A tune or a few words can linger there.','気持ちも思いも含む「心」。音楽や誰かのひと言が忘れられないときにも使います。'],
+['wa','和','わ','Wa','Harmony','','和を大切にする。','We value harmony.','Wa can mean harmony among people. In washoku it also marks food as Japanese.','人と人の調和を表す「和」。「和食」のように日本の様式を示すこともあります。'],
+['michi','道','みち','Michi','Path','','この道を行く。','I take this path.','Michi is a road. Read dō in shodō, calligraphy, it suggests a practice you follow over time.','歩く「道」はみち。「書道」のどうには、繰り返し学び深めていく意味が重なります。'],
+['ma','間','ま','Ma','Space / interval','','一呼吸、間を置く。','I pause for a breath.','In conversation, ma is the timing of a pause. On paper, try looking at the space between strokes.','会話の中で言葉と言葉をつなぐ「間」。書を見るときは、線と線のあいだにも目を向けてみてください。']
+].map(([id,k,h,r,m,img,j,e,c,d,a,b])=>({id,k,h,r,m,img,j,e,c,d,a,b}));
+// Only enter approved offers. No product or price is implied by an image.
+const OFFERS={};
+const existing={sora:152517051,ichigo:152516909,kiki:152516798,inu:152513921,yume:152510131,jiyu:152517169,shizen:152517101};
+const digital=w=>existing[w.id]?link('https://konzjapan.base.shop/items/'+existing[w.id],t('Digital edition on BASE','同じ言葉のデジタル版')):'';
+const art=WORKS.filter(w=>w.img),find=id=>WORKS.find(w=>w.id===id),photos=['kyoto','alley','autumn'];
+let jp=location.search.includes('lang=ja'),photo=0,all=false,lesson='taiyo',current,shop='taiyo';
+const t=(e,j)=>jp?j:e, pic=w=>'<img src="assets/'+w.img+'.jpg" alt="'+w.k+' · '+w.r+'">',
+link=(href,label,cls='line')=>'<a class="'+cls+'" href="'+href+'">'+label+' <span>↗</span></a>',
+workLink=w=>link('#work='+w.id,t('View artwork','作品を見る')),
+option=(w,id)=>'<option value="'+w.id+'" '+(id===w.id?'selected':'')+'>'+w.k+'　'+w.r+' · '+w.m+'</option>',
+tag=s=>'<div class="tag">'+s+'</div>',
+title=w=>'<h2>'+w.k+' <em>'+w.r+'</em></h2><div class="small">'+w.h+'　/　'+w.m+'</div>',
+note=w=>w.a?'<p class="prose"><i>“'+t(w.a,w.b)+'”</i>　— KOHEI</p>':'';
+function offer(w){
+let o=OFFERS[w.id]||{},live=o.status==='available'&&o.approved===true&&Number.isInteger(o.price)&&o.price>0&&/^https:\/\/konzjapan\.base\.shop\/items\/\d+$/.test(o.url);
+if(w.id==='yume')return digital(w);return '<div class="sale">'+t('Original · ','原画 · ')+(live?t('Available','販売中')+' · ¥'+o.price.toLocaleString('en-US'):o.status==='sold'?t('Sold','売約済み'):w.id==='taiyo'?t('In preparation','準備中'):o.status==='nfs'?t('Not for sale','非売品'):t('Not listed','販売未設定'))+'</div>'+(live?link(o.url,t('Buy on BASE','BASEで購入'),'action'):'')
 }
-function closeWork(){
-  viewer.classList.remove('open'); document.body.style.overflow = '';
-  history.replaceState(null, '', location.pathname + location.search);
-  document.title = '近藤晃平 書道作品集 ｜ KOHEI KONDO ART PROJECT — 京都';
-  if (lastFocus) lastFocus.focus();
+let paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function pausePhoto(){paused=!paused;scene();$('#pause').focus()}
+function scene(){
+$('#scene').innerHTML='<img src="assets/'+photos[photo]+'.jpg" alt="'+[t('A pagoda at sunset in Kyoto','夕暮れの京都と五重塔'),t('A Kyoto street at dusk','夕暮れの京都の通り'),t('Autumn leaves','紅葉')][photo]+'"><figcaption class="row"><span class="small">0'+(photo+1)+'　/　03　 ·　'+[t('Kyoto at dusk','夕暮れの京都'),t('Evening walk','宵の散歩'),t('Autumn light','秋の光')][photo]+'</span>'+arrows('slide').replace('<button','<button id="pause" aria-label="'+(paused?t('Play','再生'):t('Pause','停止'))+'" onclick="pausePhoto()">'+(paused?'▷':'Ⅱ')+'</button><button')+'</figcaption>'
 }
-viewer.querySelector('.close').onclick = closeWork;
-viewer.querySelector('.prev').onclick = () => openWork(cur - 1);
-viewer.querySelector('.next').onclick = () => openWork(cur + 1);
-viewer.addEventListener('click', e => { if (e.target === viewer || e.target.tagName === 'FIGURE') closeWork(); });
-addEventListener('keydown', e => {
-  if (!viewer.classList.contains('open')) return;
-  if (e.key === 'Escape') closeWork(); if (e.key === 'ArrowLeft') openWork(cur - 1); if (e.key === 'ArrowRight') openWork(cur + 1);
-});
-$('#sh-copy').onclick = async e => {
-  const u = e.currentTarget.dataset.url;
-  try { if (navigator.share && matchMedia('(pointer:coarse)').matches) { await navigator.share({title: document.title, url: u}); return; }
-        await navigator.clipboard.writeText(u); e.currentTarget.textContent = 'コピーしました ✓'; }
-  catch(_) { prompt('このリンクをコピーしてください', u); }
-};
-(function(){ const m = location.hash.match(/work=([\w-]+)/); if (m) { const i = WORKS.findIndex(w => w.id === m[1]); if (i >= 0) openWork(i, false); } })();
-
-/* 掛軸：作品が静かに入れ替わる（KOHEI Desk と同じ） */
-(function(){
-  const frame = $('#frame'), title = $('#scroll-title'); let k = 0;
-  WORKS.forEach(w => { const d = document.createElement('div'); d.className = 'slide'; d.innerHTML = `<img src="${w.hero || w.img}" alt="" loading="lazy">`; frame.appendChild(d); });
-  const slides = frame.children;
-  function show(){ [...slides].forEach((s,i) => s.classList.toggle('on', i === k));
-    title.style.opacity = 0; setTimeout(() => { title.innerHTML = `${WORKS[k].title}<small>${WORKS[k].read}</small>`; title.style.opacity = 1; }, 400); }
-  show(); if (!reduce) setInterval(() => { k = (k + 1) % WORKS.length; show(); }, 7000);
-  $('#scroll').onclick = () => openWork(k);
-})();
-
-/* 京都時計：見る人がどこにいても京都の時刻を指す */
-(function(){
-  const fmt = new Intl.DateTimeFormat('ja-JP', {timeZone:'Asia/Tokyo', hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false, month:'numeric'});
-  const seasons = ['冬','冬','春','春','春','夏','夏','夏','秋','秋','秋','冬'];
-  const hr = $('.kyoto-clock .hr'), mn = $('.kyoto-clock .mn'), sc = $('.kyoto-clock .sec');
-  function tick(){
-    const p = Object.fromEntries(fmt.formatToParts(new Date()).map(x => [x.type, x.value]));
-    const h = +p.hour % 24, m = +p.minute, s = +p.second, mo = +p.month;
-    $('#kyoto-time').textContent = `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}`;
-    $('#kyoto-season').textContent = `${seasons[mo-1]}の京都・${h < 5 || h >= 18 ? '夜' : h < 10 ? '朝' : h < 16 ? '昼' : '夕暮れ'}`;
-    hr.style.transform = `rotate(${(h%12)*30 + m*.5}deg)`; mn.style.transform = `rotate(${m*6}deg)`; sc.style.transform = `rotate(${s*6}deg)`;
-  }
-  tick(); setInterval(tick, 1000);
-})();
-
-
-/* スクロールで静かに現れる */
-(function(){
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-})();
-
-/* Xの投稿 */
-(function(){
-  const box = $('#x-posts'), fallback = $('#x-fallback');
-  if (!box || !POSTS.length) return;
-  const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect();
-    const script = document.createElement('script');
-    script.src = 'https://platform.twitter.com/widgets.js'; script.async = true; script.charset = 'utf-8';
-    script.onload = function(){
-      Promise.all(POSTS.map(function(url){
-        const id = (url.match(/status\/(\d+)/) || [])[1];
-        if (!id) return Promise.resolve();
-        const slot = document.createElement('div'); box.appendChild(slot);
-        return window.twttr.widgets.createTweet(id, slot, {dnt:true,lang:'ja',theme:'dark',align:'left'}).then(function(node){if(!node) slot.remove()});
-      })).then(function(){if(!box.children.length) fallback.hidden=false});
-    };
-    script.onerror = function(){fallback.hidden=false};
-    document.head.appendChild(script);
-  }, {rootMargin:'400px'});
-  io.observe(box);
-})();
-</script>
-</body>
-</html>
+function arrows(fn){return '<div class="arrows"><button aria-label="'+t('Previous','前へ')+'" onclick="'+fn+'(-1)">←</button><button aria-label="'+t('Next','次へ')+'" onclick="'+fn+'(1)">→</button></div>'}
+function slide(n){photo=(photo+n+3)%3;scene()}
+function gallery(){
+$('#grid').innerHTML=art.slice(0,all?art.length:3).map(w=>'<button onclick="location.hash=\'work='+w.id+'\'"><div class="mount">'+pic(w)+'</div><div class="name">'+w.k+' <small>'+w.r+'</small></div><span class="small muted">'+w.m+'</span></button>').join('');
+$('#more').textContent=all?t('Show less −','閉じる −'):t('All works','全作品')+' ('+art.length+') ＋';
+}
+function learn(){
+let w=find(lesson);
+$('#learn').innerHTML='<div>'+(w.img?pic(w):'<div class="letter">'+w.k+'</div>')+'</div><div>'+tag(t('Learn Japanese','日本語と文化'))+'<h2>Beyond Kanji</h2><select aria-label="'+t('Choose a word','言葉を選ぶ')+'" onchange="lesson=this.value;learn();history.replaceState(null,\'\',\'#word=\'+lesson)">'+WORKS.map(x=>option(x,lesson)).join('')+'</select><div class="small">'+w.h+'　/　'+w.r+'　/　'+w.m+'</div><div class="example">'+w.j+'<span>'+w.e+'</span></div><p class="prose">'+t(w.c,w.d)+'</p><div class="row">'+(w.img?workLink(w):link('#works',t('Gallery','作品集')))+link('#word='+WORKS[(WORKS.indexOf(w)+1)%WORKS.length].id,t('Next word','次の言葉'))+'</div></div>'
+}
+function storeView(){
+let w=find(shop);
+$('#collect').innerHTML='<div>'+tag(t('Shop · Originals','ショップ・原画'))+'<h2>'+t('Ink on paper.','半紙に、墨。')+'</h2><p class="prose">'+t('I’m preparing a selection of handwritten originals on hanshi, the paper I use for calligraphy. The first piece I’m considering is Taiyō.','半紙に書いた直筆の原画をお届けする準備をしています。最初の候補は「太陽」です。')+'</p><select aria-label="'+t('Select work','作品を選ぶ')+'" onchange="shop=this.value;storeView()">'+art.filter(x=>x.id!=='yume').map(x=>option(x,shop)).join('')+'</select>'+offer(w)+'<div class="links">'+workLink(w)+link(BASE,t('BASE storefront','既存のBASEショップ'))+'</div><p class="muted">'+t('English notes and framing are in development. For an existing custom name commission, visit BASE.','英語の解説カードと額装は準備中です。名入れ書道は既存のBASEでご覧いただけます。')+'</p>'+link('https://konzjapan.base.shop/items/153252870',t('Custom name art on BASE','名入れ書道の原画を見る'))+'</div><div class="shopArt">'+pic(w)+'</div>'
+}
+function clock(){$('#clock').textContent=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Tokyo'})}
+function render(){
+document.documentElement.lang=jp?'ja':'en';
+$('#ja').setAttribute('aria-pressed',jp);$('#en').setAttribute('aria-pressed',!jp);
+$('#menu').setAttribute('aria-label',t('Menu','メニュー'));
+$('#nav').innerHTML=['works','learn','collect','about','haramaki'].map((id,i)=>'<a href="#'+id+'">'+t(['Gallery','Learn Japanese','Shop','My Story','Haramaki'][i],['作品集','日本語と文化','ショップ','僕の話','腹巻き'][i])+'</a>').join('');
+$('#home').innerHTML='<section class="hero"><div>'+tag('Kyoto, Japan　 <time id="clock"></time>')+'<h1>'+t('Japan<br><em>through my eyes.</em>','僕の目を通して<br>伝える、日本。')+'</h1><p class="sub">'+t('僕の目を通して伝える、日本。','Japan through my eyes.')+'</p><div class="actions">'+link('#works',t('Explore gallery','書道作品を見る'),'action')+link('#collect',t('Shop originals','原画のご案内'))+'</div></div><figure id="scene"></figure></section>'+
+'<section id="works">'+tag(t('Selected calligraphy','書道作品'))+'<div class="row"><h2>'+t('Gallery','作品集')+'</h2>'+link('#learn',t('Learn Japanese','日本語を学ぶ'))+'</div><div class="grid" id="grid"></div><button class="line" id="more" onclick="all=!all;gallery()"></button></section><section id="learn" class="split wash"></section><section id="collect" class="split"></section>'+
+'<section class="split wash" id="about"><img src="assets/river.jpg" loading="lazy" alt="'+t('Reflections at dusk','水面に映る夕空')+'"><div>'+tag(t('My Story · Kohei Kondo','僕の話・近藤晃平'))+'<h2>'+t('Before the brush<br>touches paper.','筆を持つ前の、<br>一呼吸。')+'</h2><p class="prose">'+t('Thinking about the word hara, I noticed something I already do. Just before I pick up my brush, I take a breath. I’d been doing it without thinking.','「腹」のことを考えていて、ふと気づいたんです。筆を持つ前の一呼吸。そういえば僕も、自然にやっていました。')+'</p><p class="prose" id="philosophy">'+t('Kyoto has taught me something about age, too. The things we keep tending to can grow more beautiful as they get older. I learned that from this city and the people who live here.','古びることと、朽ちることは違う。手を入れ続けるものは、古くなっても美しい。京都の町と、そこで暮らす人から教わった美学です。')+'</p><div class="links" id="music">'+link('https://music.apple.com/jp/playlist/j/pl.u-oZyl3XWTDvmvby',t('My Apple Music playlist','僕の選曲・Apple Music'))+'</div></div></section>'+
+'<section id="haramaki" class="split"><div>'+tag(t('In development','準備中'))+'<h2>'+t('Haramaki','腹巻き')+'</h2><p class="prose">'+t('A haramaki is a band of fabric worn around the belly for warmth. I’m exploring how a handwritten phrase might find a place on that cloth.','お腹を温める腹巻きに、自分が書いた言葉をのせたい。書と、日々の暮らしの中にある知恵を結ぶ試みです。')+'</p>'+link('#word=hara',t('The word hara','「腹」を読む'))+'</div><img src="assets/ichigo.jpg" loading="lazy" alt="一期一会 · Ichigo ichie"></section>';
+$('#connect').innerHTML='<div id="journal">'+tag(t('From Kyoto','京都から'))+'<h2>'+link(IG,'@kohei_sun0127','')+'</h2></div><div class="links">'+[[IG,'Instagram'],['https://x.com/kohei_sun0127','X'],['https://note.com/kohei_sun0127','note'],['https://www.youtube.com/@konkon_kyoto','YouTube'],['https://www.tiktok.com/@kohei_kyoto','TikTok'],['#home',t('Back to top','トップへ')]].map(x=>link(...x)).join('')+'</div><div class="small">© Sol Laetus KOHEI</div>';
+scene();clock();gallery();learn();storeView();
+}
+const modal=$('#modal');
+function show(w){
+current=w;$('#inside').innerHTML='<div class="split detail"><div>'+pic(w)+'</div><div>'+tag(w.id==='yume'?'Digital art':t('Calligraphy','書道'))+title(w)+'<p class="prose">'+t(w.c,w.d)+'</p>'+note(w)+offer(w)+(w.id==='yume'?'':digital(w))+'<div class="links">'+link('#word='+w.id,t('Usage & culture','使い方を読む'))+(w.id==='yume'?'':link('#collect',t('Shop details','原画のご案内')))+'<button class="line" id="copy">'+t('Copy link','リンクをコピー')+'</button></div>'+arrows('nextWork')+'</div></div>';
+$('#copy').onclick=async function(){try{await navigator.clipboard.writeText(location.protocol==='file:'?location.hash:location.href);this.textContent=t('Copied','コピーしました')}catch{this.textContent=location.hash}};
+if(!modal.open)modal.showModal();modal.scrollTop=0;
+}
+function nextWork(n){let w=art[(art.indexOf(current)+n+art.length)%art.length];history.replaceState(null,'','#work='+w.id);show(w)}
+function route(){
+let [id,key]=location.hash.slice(1).split('='),w=find(key);
+if(id==='work'&&w?.img)return show(w);
+if(modal.open){if(id==='collect'&&current.id!=='yume'){shop=current.id;storeView()}modal.close()}
+if(id==='word'&&w){lesson=w.id;learn();id='learn'}
+if(id==='top'||id==='home'||!id)return scrollTo(0,0);
+document.getElementById(({gallery:'works',shop:'collect',vision:'haramaki',story:'about'})[id]||id)?.scrollIntoView()
+}
+function closeWork(){history.replaceState(null,'','#works');modal.close()}
+modal.oncancel=e=>{e.preventDefault();closeWork()};$('.close').onclick=closeWork;modal.addEventListener('click',e=>{if(e.target===modal)closeWork()});
+document.onkeydown=e=>{if(modal.open&&['ArrowLeft','ArrowRight'].includes(e.key))nextWork(e.key==='ArrowLeft'?-1:1)};
+$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+$('header').addEventListener('click',e=>{if(e.target.closest('a')){$('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}});
+function language(v){jp=v;render();$('.close').setAttribute('aria-label',t('Close','閉じる'));if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+(jp?'?lang=ja':'')+location.hash)}
+$('#en').onclick=()=>language(false);$('#ja').onclick=()=>language(true);
+window.onhashchange=route;
+let lastChange=Date.now();
+document.addEventListener('click',()=>lastChange=Date.now());
+setInterval(()=>{if(!paused&&!document.hidden&&!modal.open&&scrollY<100&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&Date.now()-lastChange>12000&&!$('#scene').matches(':hover,:focus-within'))slide(1)},12000);render();route();setInterval(clock,15000);
+</script></body></html>
