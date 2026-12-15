@@ -29,7 +29,7 @@ assets/      作品画像・OG画像
 
 - **公開トップ（このリポジトリ＝GitHub Pages）**：書道・京都・音楽だけを置く。
 - **本人用（公開サイトからリンクしない）**：KOHEI WORKBENCH（業務・営業）、Muse の Laetus ワークベンチ（日誌・タスク・DJプレイリスト原本）。
-- MUSIC 欄は本人指定の Apple Music プレイリスト（KOHEIのJ）への**公開リンクだけ**を載せる。差し替えは `#music` 内の href のみ。
+- MUSIC 欄（`#music`）は Apple Music へのリンクをやめ、音楽の実績を一文だけ載せる（2026-12-15）。TikTokの動画で「Cosmic Rebirth」が1,300万回以上再生（ストリーミング再生ではないので「Streams」と書かない）。
 - `kohei-kondo-working-site.kohei-sun0127.chatgpt.site` は公開の正本にしない（外部から401）。ChatGPT は下書き・推敲用。
 動き（2026-11-21）：掛軸の作品スライド・京都時計・スクロールで静かに現れる、の3つだけ。「動きを減らす」設定の端末では自動で止まります。
 
