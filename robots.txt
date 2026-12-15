@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://jokkers-terrace.github.io/kohei-working-site/sitemap.xml
+Sitemap: https://kohei-sun0127.github.io/sitemap.xml

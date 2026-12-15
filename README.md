@@ -1,6 +1,6 @@
 # KOHEI KONDO ｜ ART PROJECT（公式サイト）
 
-公開URL: https://jokkers-terrace.github.io/kohei-working-site/
+公開URL: https://kohei-sun0127.github.io/
 
 **このリポジトリがサイトの正本です。** ChatGPT・Cortex・Claude Code・手元、どこから直す場合も
 必ずこのリポジトリを経由します。ここ以外で作ったサイトは正本になりません。
